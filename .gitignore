@@ -1,0 +1,11 @@
+node_modules/
+dist/
+shots/
+.venv-media/
+.recordings/
+submission/video/segments/
+submission/audio/voice-test.mp3
+.DS_Store
+*.local
+.env
+.env.*
