@@ -135,7 +135,7 @@ The first image is the cover. The two 2 A.M. images use the mobile layout inside
 ## Video
 
 **File:** `submission/video/frostline-demo.mp4`
-**Length:** 2:59 · **Picture:** 1440 × 810, captions burned in, animated title, four animated chapter cards, slow push-ins on the longest app holds, and an animated close · **Sound:** spoken narration, an original ambient score and soft chapter whoosh cues.
+**Length:** 2:59 · **Picture:** 1440 × 810, captions burned in, a warm animated title, four warm chapter cards, soft fades, drifting amber light and an animated close · **Sound:** calm spoken narration and an original ambient score.
 
 Suggested YouTube title:
 

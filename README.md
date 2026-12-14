@@ -244,7 +244,7 @@ Not checked or not possible here: a real phone install prompt, a real GPS fix, a
 
 ## Demo video
 
-The recorded demo is [submission/video/frostline-demo.mp4](submission/video/frostline-demo.mp4). It is 2:59, narrated, captioned for silent viewing, and scored with an original ambient track. It opens on an animated title, uses four animated chapter cards, adds slow push-ins on the longest app holds, and closes on an animated end card. The household and neighbours in the demo are fictional sample data.
+The recorded demo is [submission/video/frostline-demo.mp4](submission/video/frostline-demo.mp4). It is 2:59, narrated in a calm voice, captioned for silent viewing, and scored with an original ambient track. It opens on a warm animated title, uses four warm chapter cards, adds soft fades and drifting amber light across the app footage, and closes on an animated end card. The household and neighbours in the demo are fictional sample data.
 
 | Time | Scene |
 | --- | --- |
