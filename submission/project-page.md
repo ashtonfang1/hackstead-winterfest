@@ -148,7 +148,7 @@ Devpost embeds a video from YouTube, Vimeo or Youku only. A GitHub link or a raw
 3. Open the video, pick **1440p** in the quality menu, and check it in fullscreen.
 4. Paste the YouTube URL into the Video demo link field.
 
-The file: 3:06 long, 2560 × 1440 (1440p), 25 fps, H.264 High (about 3.3 Mbps), AAC stereo, 84 MB, −14.4 LUFS. Upload this file as-is. YouTube gives 1440p uploads its VP9/AV1 stream, which keeps small text sharp in fullscreen and theatre.
+The file: 3:06 long, 2560 × 1440 (1440p), 25 fps, H.264 High (about 3.4 Mbps), AAC stereo, 84.7 MB, −14.4 LUFS. Upload this file as-is. YouTube gives 1440p uploads its VP9/AV1 stream, which keeps small text sharp in fullscreen and theatre.
 
 Suggested YouTube title:
 

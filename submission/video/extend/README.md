@@ -16,9 +16,10 @@ output under `shots/finalbuild/` (a working folder that is not in git).
    Result: 3:06.52, 1440 x 810, 25 fps, -14.4 LUFS, -1.5 dBFS.
 4. `make_upload_master.sh` builds the YouTube upload master from those two files:
    Lanczos upscale to 2560 x 1440 (1440p) with a light luma sharpen
-   (`unsharp=5:5:0.35`), x264 preset slower CRF 20 (about 3.3 Mbps video),
-   AAC stereo 48 kHz, BT.709 tags, 2 s keyframes, faststart. Then an `h264_metadata`
-   copy remux writes the BT.709 colour tags into the stream.
-   Output: `submission/video/frostline-demo.mp4` - 3:06.52, 2560 x 1440, 84 MB,
-   -14.4 LUFS, -1.5 dBFS. Hackstead: upload this file to YouTube as Public and
-   pick 1440p in the player's quality menu.
+   (`unsharp=5:5:0.35`), x264 preset slower CRF 19 (about 3.4 Mbps video),
+   AAC stereo 48 kHz, 2 s keyframes, faststart. The script then runs an
+   `h264_metadata` copy remux (no re-encode) that writes BT.709 colour tags into
+   the stream and the container.
+   Output: `submission/video/frostline-demo.mp4` - 3:06.52, 2560 x 1440, 84.7 MB,
+   -14.4 LUFS, -1.5 dBFS. Upload this file to YouTube as Public and pick 1440p
+   in the player's quality menu.
