@@ -7,8 +7,8 @@ Built for [Hackstead: Winterfest](https://hackstead.devpost.com/) — theme: Win
 > Plows reach a side street late. Crews reach a house later. A neighbour reaches a neighbour in minutes.
 > Frostline turns the next 48 hours of forecast into a plan that people can act on **before** the power fails — and keeps that plan on the phone when the internet does not.
 
-- **Live app:** [Frostline](https://frostline-1andn5-preview.freebuff.site/) — public preview build, hosted on Freebuff Sites.
-- **Demo video:** [3:06 captioned demo](submission/video/frostline-demo.mp4) — upload it to YouTube before you submit; Devpost embeds YouTube, Vimeo or Youku links only.
+- **Live app:** [Frostline](https://frostline-1andn5-preview.freebuff.site/) — public preview build, hosted on Freebuff Sites. The clean production URL, `https://frostline-1andn5.freebuff.site`, is not live yet; publishing it needs your OK.
+- **Demo video:** [3:06 captioned demo](submission/video/frostline-demo.mp4) — upload it to YouTube before you submit; Devpost embeds YouTube, Vimeo or Youku links only. The 8 s ending extension is in [submission/video/extend/](submission/video/extend/).
 - **Submission package:** [SUBMISSION.md](SUBMISSION.md) · paste-ready project page fields: [submission/project-page.md](submission/project-page.md)
 - **Source:** https://github.com/ashtonfang1/hackstead-winterfest — the app, gallery and video are on `main`.
 
@@ -220,9 +220,10 @@ Deep links need the host to serve `index.html` for unknown paths. `vercel.json` 
 - The 2 A.M. layout had no horizontal scroll at 390 px and 320 px; the four picture choices, the 911 button and the exit button stayed reachable.
 - The print stylesheet produced a one-page fridge card in print emulation.
 - 390 px and 1440 px layouts had no horizontal page scroll.
-- No app console errors during the checks above. The preview host blocked the PWA manifest with a 403; the built app serves the same file locally with a 200, so this is a preview-host restriction, not a build error.
+- No app console errors during the checks above.
+- The public preview at https://frostline-1andn5-preview.freebuff.site/ was deployed from this build. The page, deep links (`/night`, `/guides/frozen-pipes`, `/prepare/kit`), `/sw.js`, `/manifest.webmanifest` and the icons return 200, and the Welcome screen renders in a browser. The 403 on the PWA manifest came from the old chat-only preview host and does not happen on the public host.
 
-Not checked or not possible here: a real phone install prompt, a real GPS fix, a real deployed host, and printing on paper. The one-page hand-off was checked by generating an A4 PDF and parsing its page count, not by printing it. The deploy and Devpost submission are still manual steps; the captioned demo is built and checked.
+Not checked or not possible here: a real phone install prompt, a real GPS fix, printing on paper, and an offline reload on the new public host (the offline reload passed earlier on the local build). The one-page hand-off was checked by generating an A4 PDF and parsing its page count, not by printing it. The captioned demo is built and checked. Still manual: upload the demo to YouTube, upload the gallery, paste the fields from [submission/project-page.md](submission/project-page.md), and submit on Devpost.
 
 ## What I learned
 

@@ -1,31 +1,21 @@
 # Frostline — Devpost project page fields
 
-Paste each block into the matching field on the Devpost project page
-(`devpost.com/software/frostline/edit` or the submission form).
-
----
+Each section below matches one field on the Devpost project page. Copy the content of that section into the field.
 
 ## Project name
 
-```text
 Frostline
-```
 
 ## Elevator pitch (tagline, 140 characters max)
 
-```text
 Most winter apps stop at the forecast. Frostline turns it into a household plan that works when the power goes out.
-```
 
 (115 characters.)
 
----
+## About the project (Project Story)
 
-## About the project
+About 1,350 words, Markdown, with one LaTeX equation.
 
-Copy everything between the lines below into the "About the project" box. It is Markdown and uses LaTeX for one equation.
-
-<!-- STORY START -->
 ## Inspiration
 
 Most winter apps answer one question: what will the weather do? At 2 A.M., with the heat off, the useful question is different: what do I do next?
@@ -95,9 +85,6 @@ The demo household, its address, its 555 phone numbers and all neighbour names a
 ## Tools and what I wrote
 
 I set the product direction, the household data model, the scoring rules and the scope, reviewed the safety copy, and tested the app in the browser. An AI coding assistant inside Freebuff wrote first drafts of the code and copy, and helped refactor and test. The app uses the open-source libraries and public APIs listed below. Everything was built for Hackstead: Winterfest 2026.
-<!-- STORY END -->
-
----
 
 ## Built with (20 tags, one at a time; 25 max)
 
@@ -124,24 +111,18 @@ Accessibility
 Responsive design
 ```
 
----
-
 ## "Try it out" links
-
-Add these two links:
 
 | Label | URL |
 | --- | --- |
 | Live app | https://frostline-1andn5-preview.freebuff.site/ |
 | Code on GitHub | https://github.com/ashtonfang1/hackstead-winterfest |
 
-A cleaner production URL, https://frostline-1andn5.freebuff.site, can replace the preview link after a production deploy.
-
----
+Do not paste `https://frostline-1andn5.freebuff.site` yet; that clean production address is not live.
 
 ## Project Media — image gallery (upload in this order)
 
-All 12 files are 1536 × 1024 (3:2), PNG, and under 1 MB. File names include the order.
+All 12 files are 1536 × 1024 (3:2), PNG, and under 1 MB.
 
 1. `submission/gallery/01-today.png` — Today: the storm and the next move. **Cover image.**
 2. `submission/gallery/02-storm.png` — A live 48-hour forecast, scored for risk.
@@ -156,14 +137,12 @@ All 12 files are 1536 × 1024 (3:2), PNG, and under 1 MB. File names include the
 11. `submission/gallery/11-two-am-triage.png` — 2 A.M. mode: four pictures, no dashboard.
 12. `submission/gallery/12-two-am-step.png` — One action per screen, with your real numbers.
 
----
-
 ## Video demo link
 
-Devpost embeds a video from **YouTube, Vimeo or Youku only**. A GitHub or raw MP4 link is rejected with a red error.
+Devpost embeds a video from YouTube, Vimeo or Youku only. A GitHub link or a raw MP4 link is rejected with a red error.
 
-1. Upload `submission/video/frostline-demo.mp4` to YouTube. Set visibility to **Public** (Unlisted is not safe for judging).
-2. Copy the video URL and paste it into the Video demo link field.
+1. Upload `submission/video/frostline-demo.mp4` to YouTube and set visibility to **Public**.
+2. Paste the YouTube URL into the Video demo link field.
 
 The file: 3:06 long, 1440 × 810, 25 fps, H.264 + AAC, 32 MB, stereo, −14.4 LUFS.
 
