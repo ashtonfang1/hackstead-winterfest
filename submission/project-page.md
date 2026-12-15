@@ -124,7 +124,7 @@ Do not paste `https://frostline-1andn5.freebuff.site` yet; that clean production
 
 All 12 files are 1536 × 1024 (3:2), PNG, and under 1 MB.
 
-**One download for all 12:** [submission/frostline-gallery.zip](frostline-gallery.zip). Unzip it, select all 12 images in the Devpost file picker (they sort 01 to 12), and upload them in one step. Drag and drop works too.
+**One download for all 12:** https://raw.githubusercontent.com/ashtonfang1/hackstead-winterfest/main/submission/frostline-gallery.zip (5.8 MB). Unzip it, open the `frostline-gallery` folder, select all 12 images in the Devpost file picker (they sort 01 to 12), and upload them in one step. Drag and drop works too.
 
 1. `submission/gallery/01-today.png` — Today: the storm and the next move. **Cover image.**
 2. `submission/gallery/02-storm.png` — A live 48-hour forecast, scored for risk.
