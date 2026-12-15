@@ -144,9 +144,11 @@ All 12 files are 1536 × 1024 (3:2), PNG, and under 1 MB.
 Devpost embeds a video from YouTube, Vimeo or Youku only. A GitHub link or a raw MP4 link is rejected with a red error.
 
 1. Upload `submission/video/frostline-demo.mp4` to YouTube and set visibility to **Public**.
-2. Paste the YouTube URL into the Video demo link field.
+2. Wait until YouTube finishes processing the HD version (it can take a few minutes).
+3. Open the video, pick **1440p** in the quality menu, and check it in fullscreen.
+4. Paste the YouTube URL into the Video demo link field.
 
-The file: 3:06 long, 1440 × 810, 25 fps, H.264 + AAC, 32 MB, stereo, −14.4 LUFS.
+The file: 3:06 long, 2560 × 1440 (1440p), 25 fps, H.264 High (about 3.3 Mbps), AAC stereo, 84 MB, −14.4 LUFS. Upload this file as-is. YouTube gives 1440p uploads its VP9/AV1 stream, which keeps small text sharp in fullscreen and theatre.
 
 Suggested YouTube title:
 
@@ -173,4 +175,6 @@ Built with React, TypeScript and Vite. Weather by Open-Meteo. No account, no app
 1:20 2 A.M. mode
 2:01 During, Street and brief
 2:28 Guides, offline and close
+
+Tip: pick 1440p in the quality menu for the sharpest text.
 ```

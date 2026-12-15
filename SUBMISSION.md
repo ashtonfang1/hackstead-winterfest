@@ -20,7 +20,7 @@ The paste-ready text for every Devpost field is in [submission/project-page.md](
 
 - **Live app:** https://frostline-1andn5-preview.freebuff.site/ — public preview build on Freebuff Sites, published. The app, deep links (`/night`, `/guides/frozen-pipes`, `/prepare/kit`), the service worker, the manifest and the icons return 200, and the Welcome screen renders in a browser. The clean production URL, `https://frostline-1andn5.freebuff.site`, is not live yet.
 - **Code:** https://github.com/ashtonfang1/hackstead-winterfest — public repository, `main` branch.
-- **Demo video file:** `submission/video/frostline-demo.mp4` — 3:06, 1440 × 810, 25 fps, H.264 + AAC, 32 MB, stereo, loudness −14.4 LUFS, true peak −1.5 dBFS. The Hackstead rule asks for 3–5 minutes; the master was 2:59 and the end card now holds 8 s longer. The build scripts for that extension are in `submission/video/extend/`.
+- **Demo video file (YouTube upload master):** `submission/video/frostline-demo.mp4` — 3:06, 2560 × 1440 (1440p), 25 fps, H.264 High (about 3.3 Mbps), AAC stereo 48 kHz, 84 MB, loudness −14.4 LUFS, true peak −1.5 dBFS. It is the 1440 × 810 footage upscaled with Lanczos and light sharpening, so YouTube gives it the VP9/AV1 1440p stream and small text stays sharp in fullscreen and theatre. The Hackstead rule asks for 3–5 minutes; the master was 2:59 and the end card now holds 8 s longer. The build scripts are in `submission/video/extend/`.
 - **Gallery:** 12 PNG files, 1536 × 1024 (3:2), each under 1 MB. Upload in filename order; `01-today.png` is the cover. All 12 are bundled in `submission/frostline-gallery.zip` (5.8 MB, rebuilt by `scripts/make-gallery-zip.py`): https://raw.githubusercontent.com/ashtonfang1/hackstead-winterfest/main/submission/frostline-gallery.zip
 - **Demo data:** the household, its address, its 555 phone numbers and all neighbour names are fictional.
 
@@ -29,7 +29,8 @@ The paste-ready text for every Devpost field is in [submission/project-page.md](
 Devpost embeds a video from YouTube, Vimeo or Youku only. A GitHub link or a raw MP4 link is rejected.
 
 1. Upload `submission/video/frostline-demo.mp4` to YouTube and set it to **Public**.
-2. Paste the YouTube URL into the **Video demo link** field.
+2. Wait until YouTube finishes the HD version, then pick **1440p** in the player's quality menu to check it.
+3. Paste the YouTube URL into the **Video demo link** field.
 
 The suggested YouTube title and description are in [submission/project-page.md](project-page.md), under "Video demo link".
 

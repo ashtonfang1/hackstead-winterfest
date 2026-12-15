@@ -247,6 +247,8 @@ Not checked or not possible here: a real phone install prompt, a real GPS fix, p
 
 The recorded demo is [submission/video/frostline-demo.mp4](submission/video/frostline-demo.mp4). It is 3:06, narrated in a calm voice, captioned for silent viewing, and scored with an original ambient track. It opens on a warm animated title, uses four warm chapter cards, adds soft fades and drifting amber light across the app footage, and closes on an animated end card that holds while the snow drifts. The household and neighbours in the demo are fictional sample data. The length meets the Hackstead rule of 3–5 minutes.
 
+The file is the YouTube upload master: 2560 × 1440 (1440p), 25 fps, H.264 High at CRF 20 (about 3.3 Mbps), AAC stereo 48 kHz, 84 MB, −14.4 LUFS, −1.5 dBFS. It is a Lanczos upscale of the 1440 × 810 footage with a light luma sharpen. A 1440p upload gets YouTube's VP9/AV1 stream, which stays sharp in fullscreen and theatre. Built by [submission/video/extend/make_upload_master.sh](submission/video/extend/make_upload_master.sh) from `visual_187.mp4` and `master_audio_187.wav`.
+
 | Time | Scene |
 | --- | --- |
 | 0:00 | Cold open |
