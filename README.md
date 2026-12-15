@@ -263,7 +263,7 @@ The recorded demo is [submission/video/frostline-demo.mp4](submission/video/fros
 - [x] Public live app: https://frostline-1andn5-preview.freebuff.site/ (Freebuff Sites preview; the clean production URL is https://frostline-1andn5.freebuff.site after a production deploy).
 - [ ] Upload [the demo](submission/video/frostline-demo.mp4) to YouTube (public) and paste the YouTube link into the Devpost video field.
 - [ ] Paste the project page fields from [submission/project-page.md](submission/project-page.md).
-- [ ] Upload the 12 gallery images in `submission/gallery/` in filename order.
+- [ ] Upload the 12 gallery images in `submission/gallery/` in filename order (one zip with all 12: `submission/frostline-gallery.zip`).
 - [ ] Claim the free `.xyz` domain after submission (a parent or guardian registers if you are under 18).
 
 ## Credits
