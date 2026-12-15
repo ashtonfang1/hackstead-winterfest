@@ -7,10 +7,10 @@ Built for [Hackstead: Winterfest](https://hackstead.devpost.com/) — theme: Win
 > Plows reach a side street late. Crews reach a house later. A neighbour reaches a neighbour in minutes.
 > Frostline turns the next 48 hours of forecast into a plan that people can act on **before** the power fails — and keeps that plan on the phone when the internet does not.
 
-- **Live preview (this chat only):** [Frostline on the web](https://pv-1e910d107e74-agent37-4d0da727-3d0f-4fd7-881f-cfcc33b4d61a.freebuff.site/) — this URL needs the build chat session. Deploy `dist/` for a public link.
-- **Demo video:** [3-minute captioned demo](submission/video/frostline-demo.mp4) — upload this to YouTube before you submit.
-- **Submission package:** [SUBMISSION.md](SUBMISSION.md)
-- **Source:** the current app is in this workspace. GitHub `main` has only notes and an old HTML prototype; push before you submit.
+- **Live app:** [Frostline](https://frostline-1andn5-preview.freebuff.site/) — public preview build, hosted on Freebuff Sites.
+- **Demo video:** [3:06 captioned demo](submission/video/frostline-demo.mp4) — upload it to YouTube before you submit; Devpost embeds YouTube, Vimeo or Youku links only.
+- **Submission package:** [SUBMISSION.md](SUBMISSION.md) · paste-ready project page fields: [submission/project-page.md](submission/project-page.md)
+- **Source:** https://github.com/ashtonfang1/hackstead-winterfest — the app, gallery and video are on `main`.
 
 ---
 
@@ -244,7 +244,7 @@ Not checked or not possible here: a real phone install prompt, a real GPS fix, a
 
 ## Demo video
 
-The recorded demo is [submission/video/frostline-demo.mp4](submission/video/frostline-demo.mp4). It is 2:59, narrated in a calm voice, captioned for silent viewing, and scored with an original ambient track. It opens on a warm animated title, uses four warm chapter cards, adds soft fades and drifting amber light across the app footage, and closes on an animated end card. The household and neighbours in the demo are fictional sample data.
+The recorded demo is [submission/video/frostline-demo.mp4](submission/video/frostline-demo.mp4). It is 3:06, narrated in a calm voice, captioned for silent viewing, and scored with an original ambient track. It opens on a warm animated title, uses four warm chapter cards, adds soft fades and drifting amber light across the app footage, and closes on an animated end card that holds while the snow drifts. The household and neighbours in the demo are fictional sample data. The length meets the Hackstead rule of 3–5 minutes.
 
 | Time | Scene |
 | --- | --- |
@@ -258,10 +258,10 @@ The recorded demo is [submission/video/frostline-demo.mp4](submission/video/fros
 
 ## Submission checklist
 
-- [ ] Push this workspace to the repository's `main` branch. The current app is not on `main` yet.
-- [ ] Deploy `dist/` (Vercel or Netlify recommended) and put the URL at the top of this file. GitHub Pages needs an extra `404.html` copy of `index.html` for deep links.
-- [ ] Upload [the demo](submission/video/frostline-demo.mp4) to YouTube and add the link at the top of this file.
-- [ ] Paste the Devpost story, tags and links from [SUBMISSION.md](SUBMISSION.md).
+- [x] Push this workspace to the repository's `main` branch.
+- [x] Public live app: https://frostline-1andn5-preview.freebuff.site/ (Freebuff Sites preview; the clean production URL is https://frostline-1andn5.freebuff.site after a production deploy).
+- [ ] Upload [the demo](submission/video/frostline-demo.mp4) to YouTube (public) and paste the YouTube link into the Devpost video field.
+- [ ] Paste the project page fields from [submission/project-page.md](submission/project-page.md).
 - [ ] Upload the 12 gallery images in `submission/gallery/` in filename order.
 - [ ] Claim the free `.xyz` domain after submission (a parent or guardian registers if you are under 18).
 

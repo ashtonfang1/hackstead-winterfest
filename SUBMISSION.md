@@ -109,9 +109,9 @@ Responsive design
 
 ## Try it out links
 
-- **Live app:** https://pv-1e910d107e74-agent37-4d0da727-3d0f-4fd7-881f-cfcc33b4d61a.freebuff.site/ — **this preview only opens inside the build chat.** Replace it with a public URL before you paste it into Devpost.
-- **Code:** https://github.com/ashtonfang1/hackstead-winterfest — **`main` has only notes and an old HTML prototype.** Push this workspace first.
-- **Demo video:** `submission/video/frostline-demo.mp4` — upload this to YouTube, then paste the YouTube link here.
+- **Live app:** https://frostline-1andn5-preview.freebuff.site/ — public preview build, hosted on Freebuff Sites. Checked: the page, deep links (`/night`, `/guides/frozen-pipes`), the service worker and the app icon all return 200, and the Welcome screen renders in a browser.
+- **Code:** https://github.com/ashtonfang1/hackstead-winterfest — public GitHub repository, `main` branch.
+- **Demo video:** `submission/video/frostline-demo.mp4` (also in the repo). **Devpost accepts YouTube, Vimeo or Youku links only.** Upload the file to YouTube as Public, then paste the YouTube link into the Video demo link field. The raw GitHub link will be rejected.
 
 ## Project media
 
@@ -135,7 +135,7 @@ The first image is the cover. The two 2 A.M. images use the mobile layout inside
 ## Video
 
 **File:** `submission/video/frostline-demo.mp4`
-**Length:** 2:59 · **Picture:** 1440 × 810, captions burned in, a warm animated title, four warm chapter cards, soft fades, drifting amber light and an animated close · **Sound:** calm spoken narration and an original ambient score.
+**Length:** 3:06 · **Picture:** 1440 × 810, captions burned in, a warm animated title, four warm chapter cards, soft fades, drifting amber light and an animated close · **Sound:** calm spoken narration and an original ambient score. Loudness −14.4 LUFS, true peak −1.5 dBFS.
 
 Suggested YouTube title:
 
@@ -145,7 +145,7 @@ Suggested description:
 
 > Most winter apps stop at the forecast. Frostline turns it into a household plan that works when the power goes out.
 >
-> A 3-minute demo of the live forecast, the calculated kit, the cold clock, the 2 A.M. emergency mode, the street phone tree, the printable brief, and the offline guides.
+> A 3-minute demo (3:06) of the live forecast, the calculated kit, the cold clock, the 2 A.M. emergency mode, the street phone tree, the printable brief, and the offline guides.
 >
 > Built with React, TypeScript and Vite. Weather by Open-Meteo. No account, no app server, no tracking. The household and neighbours in the demo are fictional sample data.
 >
@@ -159,10 +159,10 @@ Suggested description:
 
 ## Before you submit
 
-- [ ] Put the current app on the repository’s `main` branch. The remote currently has only notes and an old HTML prototype; this workspace contains the app that is in the video.
-- [ ] Deploy `dist/` to a permanent host and replace the preview URL with that address.
-- [ ] Upload `submission/video/frostline-demo.mp4` to YouTube and put the link in the video field.
-- [ ] Upload the 12 gallery images in the order above.
-- [ ] Paste the story, tags, project name and elevator pitch.
+- [x] Put the current app on the repository’s `main` branch.
+- [x] Publish a public live link: https://frostline-1andn5-preview.freebuff.site/
+- [ ] Upload `submission/video/frostline-demo.mp4` to YouTube as Public and put the YouTube link in the Video demo link field.
+- [ ] Upload the 12 gallery images in `submission/gallery/` in the order above.
+- [ ] Paste the fields from `submission/project-page.md` (name, pitch, story, tags, links).
 - [ ] Open the Devpost preview on a phone and a desktop. Check that the live link, video and first image work.
 - [ ] Keep the live link up through judging on 5 January 2027.

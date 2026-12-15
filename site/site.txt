@@ -1,0 +1,5 @@
+siteId: 6609bc4d-033b-4007-9580-07aedee6f204
+name: Frostline
+preview: https://frostline-1andn5-preview.freebuff.site
+production: https://frostline-1andn5.freebuff.site
+manifest: site-manifest.json
